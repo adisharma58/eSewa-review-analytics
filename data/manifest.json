@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-12T09:51:52+00:00",
-  "last_run_new_reviews": 4,
+  "last_run_utc": "2026-12-13T07:41:14+00:00",
+  "last_run_new_reviews": 0,
   "last_run_skipped_today": 0,
   "total_reviews_seen": 953,
   "daily_files": [
@@ -757,6 +757,7 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ]
 }
