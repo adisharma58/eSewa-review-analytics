@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-15T14:18:43+00:00",
-  "last_run_new_reviews": 7,
+  "last_run_utc": "2026-12-16T08:46:00+00:00",
+  "last_run_new_reviews": 2,
   "last_run_skipped_today": 0,
-  "total_reviews_seen": 966,
+  "total_reviews_seen": 968,
   "daily_files": [
     "daily/2013-03-12.csv",
     "daily/2013-03-14.csv",
@@ -760,6 +760,7 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ]
 }
