@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-31T23:50:47+00:00",
-  "last_run_new_reviews": 0,
+  "last_run_utc": "2027-01-01T23:59:12+00:00",
+  "last_run_new_reviews": 1,
   "last_run_skipped_today": 0,
-  "total_reviews_seen": 1037,
+  "total_reviews_seen": 1038,
   "daily_files": [
     "daily/2013-03-12.csv",
     "daily/2013-03-14.csv",
@@ -647,7 +647,8 @@
     "daily/2026-12-26.csv",
     "daily/2026-12-27.csv",
     "daily/2026-12-28.csv",
-    "daily/2026-12-29.csv"
+    "daily/2026-12-29.csv",
+    "daily/2026-12-31.csv"
   ],
   "monthly_files": [
     "monthly/2013-03.csv",
@@ -770,5 +771,7 @@
     "monthly/2026-11.csv",
     "monthly/2026-12.csv"
   ],
-  "missing_days_current_month": []
+  "missing_days_current_month": [
+    "2027-01-01"
+  ]
 }
